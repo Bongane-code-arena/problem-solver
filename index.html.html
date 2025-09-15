@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nator Carpentry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Nator Carpentry</h1>
+    <nav>
+      <ul>
+        <li><a href="#kitchen">Kitchen Units</a></li>
+        <li><a href="#wardrobe">Wardrobes</a></li>
+        <li><a href="#wallpanels">Wall Panels</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Custom Carpentry Solutions</h2>
+    <p>Expertly crafted kitchen units, wardrobes, and wall panels tailored to your space.</p>
+  </section>
+
+  <section id="kitchen" class="gallery-section">
+    <h2>Kitchen Units</h2>
+    <div class="gallery">
+      <img src="images/kitchen unit.jpg " alt="kitchen unit 1" onclick="openModal(this)">
+      <img src="images/kitchen unit 2 (2).jpg" alt="Kitchen  unit 2" onclick="openModal(this)">
+    </div>
+  </section>
+
+  <section id="wardrobe" class="gallery-section">
+    <h2>Wardrobes</h2>
+    <div class="gallery">
+      <img src="images/wardrope (1).jpg" alt=" wardrope 1" onclick="openModal(this)">
+      <img src="images/waredrope 2 (1).jpg"  alt="Wardrobe 2" onclick="openModal(this)">
+    </div>
+  </section>
+
+  <section id="wallpanels" class="gallery-section">
+    <h2>Wall Panels</h2>
+    <div class="gallery">
+      <img src="images/wall panels.jpg" alt="Wall Panel 1" onclick="openModal(this)">
+      <img src="images/1755058923612.jpg" alt="Wall Panel 2" onclick="openModal(this)">
+    </div>
+  </section>
+  <div class="contacts">
+  
+   <h3>Contact details</h3>
+  
+      
+       <p>Cellphone Number : 0818240647</p>
+       <p>email address :sambosifiso1@gmail.com</p>
+
+     
+ </div>
+  <footer>
+    <p>&copy; 2025 Nator Carpentry | Custom Woodwork Excellence</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImage">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
